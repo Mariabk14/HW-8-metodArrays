@@ -30,7 +30,6 @@ console.log(cards)
 
 const cardToUpdate = 'Карточка-4';
 const indexToUpdate = cards.indexOf(cardToUpdate);
-
 if (indexToUpdate !== -1) {
   cards.splice(indexToUpdate, 1);
 }
